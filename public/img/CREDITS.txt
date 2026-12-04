@@ -1,0 +1,7 @@
+Photos from Wikimedia Commons, used under their licenses (resized/cropped):
+dash.jpg — CC BY 2.0 — https://commons.wikimedia.org/wiki/File:Dashboard_display_showing_warning_lights_in_a_vehicle_during_nighttime_driving.jpg
+og.jpg — CC BY 2.0 (derived from dash.jpg) — https://commons.wikimedia.org/wiki/File:Dashboard_display_showing_warning_lights_in_a_vehicle_during_nighttime_driving.jpg
+diag.jpg — CC BY 2.0 — https://commons.wikimedia.org/wiki/File:Man_holding_Obd2_jack_for_car_software_diagnostic.jpg
+light.jpg — CC BY 3.0 — https://commons.wikimedia.org/wiki/File:045_Replacing_car_headlight_bulb_-_HIR2_type_12V_halogen_lightbulb_for_Toyota_Auris.jpg
+fuse.jpg — CC BY 2.0 — https://commons.wikimedia.org/wiki/File:Automotive_Fuse_Box_-_Volvo_XC90_Car_(52953529388).jpg
+wiring.jpg — CC BY-SA 4.0 — https://commons.wikimedia.org/wiki/File:Wiring_harness_module_box.JPG
